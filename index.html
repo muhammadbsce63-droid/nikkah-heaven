@@ -1,0 +1,268 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikkah Heaven — Trusted Muslim Matrimony</title>
+  <meta name="description" content="Nikkah Heaven is a trusted Pakistani Muslim matrimony service based in Rawalpindi and Islamabad. Submit your profile for free and connect with verified proposals through admin support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <a href="#top" class="brand">
+        <img src="theme.png.jpeg" alt="Nikkah Heaven logo" class="logo" />
+        <div>
+          <h1>NIKKAH HEAVEN</h1>
+          <p>Trusted Muslim matchmaking</p>
+        </div>
+      </a>
+      <div class="top-actions">
+        <a href="#register" class="button">Register Free</a>
+        <a href="https://wa.me/923360520105" target="_blank" class="button whatsapp-top-btn" aria-label="Contact Admin on WhatsApp">
+          <span>💬</span> WhatsApp
+        </a>
+        <button id="changeThemeBtn" class="button secondary" type="button" aria-label="Change theme">Theme</button>
+      </div>
+    </div>
+
+    <section class="hero-section">
+      <div class="hero-copy">
+        <span class="eyebrow">No. 1 Matrimony Service</span>
+        <h2>Find trusted rishta proposals with privacy and admin support.</h2>
+        <p>Submit your profile for free, let admin review it, and then connect with verified proposals through WhatsApp.</p>
+        <div class="hero-actions">
+          <a href="#register" class="button">Submit Profile</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <article class="stat-card">
+          <p class="stat-label">Approved Profiles</p>
+          <strong><span id="profileCount">0</span>+</strong>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">Verified Privacy</p>
+          <strong>100%</strong>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">Trusted Support</p>
+          <strong>24/7</strong>
+        </article>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="overview-section">
+      <div class="overview-card">
+        <h2>Latest registered proposals</h2>
+        <p>Profiles are reviewed before approval. Contact details remain hidden until the admin confirms the match.</p>
+      </div>
+      <div class="overview-card small-card">
+        <h3>Why choose Nikkah Heaven?</h3>
+        <ul>
+          <li>Free registration for families</li>
+          <li>Admin-managed approvals</li>
+          <li>Privacy-first contact sharing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="profiles-section">
+      <div class="section-header">
+        <h2>Latest Profiles</h2>
+        <p>Browse the most recent approved profiles and request matches through admin support.</p>
+      </div>
+      <div id="profilesList" class="profiles-grid"></div>
+    </section>
+
+    <section class="info-grid">
+      <article class="info-card">
+        <h3>How it works</h3>
+        <ul>
+          <li>Register your profile with basic details.</li>
+          <li>Admin reviews and approves profiles.</li>
+          <li>Contact details are shared only after verification.</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <h3>Trusted & secure</h3>
+        <p>We keep your information private and manage proposal introductions through verified admin support.</p>
+      </article>
+    </section>
+
+    <!-- Quranic pair quote banner -->
+    <section class="quote-banner">
+      <div class="quote-content">
+        <span class="quote-arabic">وَخَلَقْنَاكُمْ أَزْوَاجًا</span>
+        <h2>"And We created you in pairs"</h2>
+        <p>Quran 78:8</p>
+      </div>
+    </section>
+
+    <section id="register" class="form-section">
+      <div class="section-heading">
+        <h2>Register Your Profile</h2>
+        <p>Complete the form and submit your proposal for admin review.</p>
+      </div>
+      <form id="profileForm" class="profile-form">
+        <div class="form-grid">
+          <label><span>Name</span><input type="text" id="name" required /></label>
+          <label><span>Father's Name</span><input type="text" id="fatherName" required /></label>
+          <label><span>Gender</span><select id="gender" required><option value="">Select</option><option>Male</option><option>Female</option></select></label>
+          <label><span>Date of Birth</span><input type="date" id="dob" required /></label>
+          <label><span>National ID</span><input type="text" id="nid" required /></label>
+          <label><span>Height / Weight</span><input type="text" id="heightWeight" /></label>
+          <label><span>Education</span><input type="text" id="education" /></label>
+          <label><span>Job / Business</span><input type="text" id="job" /></label>
+          <label><span>Religion</span><input type="text" id="religion" value="Islam" /></label>
+          <label><span>Sect</span><input type="text" id="sect" /></label>
+          <label><span>Cast</span><input type="text" id="cast" /></label>
+          <label><span>Marital Status</span><select id="maritalStatus" required><option value="">Select</option><option>Single</option><option>Married</option><option>Divorced</option><option>Widowed</option></select></label>
+          <label><span>Looking For</span><input type="text" id="lookingFor" placeholder="Educated, decent family proposal" /></label>
+          <label><span>City / Country</span><input type="text" id="location" required /></label>
+          <label><span>Contact Number (WhatsApp)</span><input type="tel" id="contactNumber" required placeholder="e.g., +92 300 1234567" /></label>
+        </div>
+
+        <h3>Family Information</h3>
+        <div class="form-grid">
+          <label><span>Father's Profession</span><input type="text" id="fatherProfession" /></label>
+          <label><span>Mother's Status</span><input type="text" id="motherStatus" /></label>
+          <label><span>Life Style</span><input type="text" id="lifestyle" /></label>
+          <label><span>House</span><select id="house"><option value="">Select</option><option>Owner</option><option>Rental</option></select></label>
+          <label><span>Address</span><input type="text" id="address" placeholder="Current / Permanent" /></label>
+          <label><span>Brother(s) + Status</span><input type="text" id="brothers" /></label>
+          <label><span>Sister(s) + Status</span><input type="text" id="sisters" /></label>
+          <label><span>Demands</span><input type="text" id="demands" placeholder="Compatible" /></label>
+        </div>
+
+        <label class="file-input"><span>Profile Picture (optional)</span><input type="file" id="photo" accept="image/*" /></label>
+        <button type="submit" class="button submit-button">Save Profile</button>
+      </form>
+    </section>
+
+    <section id="adminPanel" class="admin-panel hidden">
+      <div class="admin-header">
+        <div>
+          <h2>Admin Dashboard</h2>
+          <p>Approve or delete submitted profiles before they appear publicly.</p>
+        </div>
+        <div style="display:flex; gap:0.6rem; align-items:center;">
+          <button id="purgeAll" class="button danger" type="button">Purge All Data</button>
+          <button id="adminLogout" class="button secondary" type="button">Logout</button>
+          <button id="closeAdmin" class="button secondary" type="button">Close</button>
+        </div>
+      </div>
+      <div class="admin-top">
+        <span>Pending: <strong id="pendingCount">0</strong></span>
+        <span>Approved: <strong id="approvedCount">0</strong></span>
+      </div>
+      <div class="admin-controls">
+        <div class="admin-filters">
+          <button class="button" data-filter="all">All</button>
+          <button class="button" data-filter="pending">Pending</button>
+          <button class="button" data-filter="approved">Approved</button>
+        </div>
+        <button id="showAddForm" class="button secondary">Add Profile</button>
+      </div>
+
+      <div id="adminAddForm" class="admin-add hidden">
+        <h3>Add Profile (Admin)</h3>
+        <form id="adminProfileForm" class="profile-form">
+          <div class="form-grid">
+            <label><span>Name</span><input type="text" id="a_name" required /></label>
+            <label><span>Gender</span><select id="a_gender"><option>Male</option><option>Female</option></select></label>
+            <label><span>Location</span><input type="text" id="a_location" /></label>
+            <label><span>Contact</span><input type="text" id="a_contact" /></label>
+            <label><span>Status</span><select id="a_status"><option value="approved">Approved</option><option value="pending">Pending</option></select></label>
+          </div>
+          <div style="margin-top:0.8rem; display:flex; gap:0.5rem;">
+            <button type="submit" class="button">Save</button>
+            <button id="cancelAdd" type="button" class="button secondary">Cancel</button>
+          </div>
+        </form>
+      </div>
+      <div id="adminList" class="admin-list"></div>
+
+      <!-- Password Update section -->
+      <div class="admin-section" style="margin-top:2.5rem; padding-top:2rem; border-top:1px solid var(--border);">
+        <h3>Change Admin Password</h3>
+        <form id="changePasswordForm" class="profile-form" style="max-width: 450px;">
+          <div style="display: grid; gap: 0.8rem;">
+            <label><span>Current Password</span><input type="password" id="currentPassword" required /></label>
+            <label><span>New Password</span><input type="password" id="newPassword" required /></label>
+            <button type="submit" class="button" style="width: fit-content;">Update Password</button>
+            <p id="passwordChangeMsg" class="success-msg hidden" style="color: #2ed573; font-weight: 600; margin: 0.5rem 0 0;"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="adminOverlay" class="admin-overlay hidden" aria-hidden="true">
+    <div class="admin-dialog" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+      <h2 id="adminLoginTitle">Admin Login</h2>
+      <p>Enter the admin password to open the dashboard.</p>
+      <form id="adminLoginForm">
+        <label>
+          Password
+          <input id="adminPassword" type="password" autocomplete="current-password" required />
+        </label>
+        <p id="adminError" class="admin-error hidden">Incorrect password. Please try again.</p>
+        <div class="admin-dialog-actions">
+          <button type="submit" class="button">Continue</button>
+          <button id="cancelAdmin" type="button" class="button secondary">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-left">
+      <p>Nikkah Heaven, Rawalpindi, Islamabad.</p>
+      <p>For trusted proposals, contact admin on WhatsApp: <a href="https://wa.me/923360520105" target="_blank" class="whatsapp-link" aria-label="WhatsApp contact"><span class="whatsapp-icon">💬</span></a></p>
+      <p class="footer-copy">© 2026 Nikkah Heaven. All rights reserved. Use of this site is subject to our terms and privacy policy.</p>
+    </div>
+    <div class="footer-right">
+      <button class="admin-footer-btn adminTrigger" type="button">🔒 Admin Dashboard</button>
+    </div>
+  </footer>
+
+  <div id="matchmakerModal" class="admin-overlay hidden" aria-hidden="true">
+    <div class="admin-dialog" style="width: min(650px, 100%); max-width: 100%;" role="dialog" aria-modal="true" aria-labelledby="matchmakerTitle">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.25rem; border-bottom:1px solid var(--border); padding-bottom:0.75rem;">
+        <h2 id="matchmakerTitle" style="margin:0; font-size:1.6rem;">Matchmaker Tool</h2>
+        <button id="closeMatchmaker" class="button secondary" style="padding:0.4rem 0.8rem; font-size:0.85rem;" type="button">Close</button>
+      </div>
+      <div id="matchmakerTargetInfo" style="margin-bottom:1.5rem; padding:1.25rem; background:rgba(255,255,255,0.03); border-radius:18px; border:1px solid var(--border);">
+        <!-- Target profile details go here -->
+      </div>
+      <h3 style="margin-top:0;">Suggested Matches</h3>
+      <div id="matchmakerResults" class="admin-list" style="max-height:380px; overflow-y:auto; padding-right:0.5rem; gap:1rem;">
+        <!-- Match cards go here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Theme selection modal shown at first visit -->
+  <div id="themeModal" class="theme-modal" aria-hidden="true">
+    <div class="theme-modal-content" role="dialog" aria-modal="true" aria-labelledby="themeModalTitle">
+      <h2 id="themeModalTitle">Choose a mood</h2>
+      <p>Select Dark or Light mode to set your preferred site appearance.</p>
+      <div class="theme-choices">
+        <button id="chooseLight" class="theme-choice">☀️ Light</button>
+        <button id="chooseDark" class="theme-choice">🌙 Dark</button>
+      </div>
+      <div style="margin-top:0.8rem; display:flex; gap:0.5rem; justify-content:center;">
+        <button id="skipTheme" class="button secondary">Skip</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
